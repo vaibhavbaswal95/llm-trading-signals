@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.json
+!results/sample*.json
+.DS_Store
+signals/__pycache__/
+backtest/__pycache__/
